@@ -89,6 +89,9 @@ body {
   font-size: 15px;
 }
 
+.messege-box2 .pesan p {
+  white-space: pre-line;
+}
 #button {
   position: absolute;
   bottom: 7rem;
