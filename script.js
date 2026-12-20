@@ -71,6 +71,8 @@ hilang1.addEventListener('click', () => {
   const speed = 50
   messege2P.innerHTML = ""
 
+  const paragraf = pesan.split('\n\n')
+  
   const typeWriter = () => {
   if (i < pesan.length) {
     const char = pesan.charAt(i)
@@ -101,4 +103,6 @@ hilang1.addEventListener('click', () => {
   }
 
   typeWriter()
+
+  
 })
