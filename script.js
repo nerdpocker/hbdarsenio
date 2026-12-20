@@ -28,9 +28,14 @@ jam.innerHTML = `${hour}:${minutes}`
 // ISI PESAN
 // ================================
 
-const pengirim = "Dede ndut"
+const pengirim = "Gesihara"
 
-const pesan = `hi, jericho sayang. happy 3rd menssive my love, 3 months with you, and i'm still grateful that our paths crossed. thank you for every little thing you do, for your patience, your affection, and for making my ordinary days feel a little more special. aku tahu hubungan kita nggak selalu berjalan mulus. ada kalanya kita sibuk, dan mungkin ada beberapa hal yang belum sepenuhnya kita pahami satu sama lain. but i hope we never get tired of figuring things out together, and i hope we get to share many more months together. i love you, sayang. aku mau jadi seseorang yang bisa kamu datangi ketika dunia terasa melelahkan, sama seperti bagaimana aku selalu senang punya kamu di hari-hari aku. i'm lucky to have you. i love you always, sayang.`
+const pesan = `I hope you have a lovely day and get to enjoy every little moment of it. i hope this new age brings you more happiness, good health, and lots of beautiful things. and may life always be kind to you.
+
+Things may be different now, but i’ll always wish the best for you. i genuinely hope you’re happy and doing well. enjoy your special day!
+
+Aku bangga sekali sama kamu. terimakasih ya, sudah bertahan, sudah mau terlahir ke bumi. 
+Aku merayakanmu -love you, always.🤍.`
 
 nama.innerHTML = pengirim
 nama1.innerHTML = pengirim
