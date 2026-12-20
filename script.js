@@ -31,9 +31,7 @@ jam.innerHTML = `${hour}:${minutes}`
 const pengirim = "Gishara"
 
 const pesan = `I hope you have a lovely day and get to enjoy every little moment of it. i hope this new age brings you more happiness, good health, and lots of beautiful things. and may life always be kind to you.
-
 Things may be different now, but i’ll always wish the best for you. i genuinely hope you’re happy and doing well. enjoy your special day!
-
 Aku bangga sekali sama kamu. terimakasih ya, sudah bertahan, sudah mau terlahir ke bumi.
 Aku merayakanmu -love you, always.🤍.`
 
