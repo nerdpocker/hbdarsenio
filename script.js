@@ -67,7 +67,6 @@ hilang1.addEventListener('click', () => {
   hilang1.style.display = "none"
   hilang2.style.display = "none"
 
-  // Pakai Array.from supaya emoji (🤍) tidak terpotong
   const chars = Array.from(pesan)
   let i = 0
   const speed = 50
@@ -75,8 +74,7 @@ hilang1.addEventListener('click', () => {
 
   const typeWriter = () => {
     if (i < chars.length) {
-      const char = chars[i]
-      messege2P.innerHTML += char
+      messege2P.innerHTML += chars[i]
       i++
 
       messege2.classList.remove('kelip')
