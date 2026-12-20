@@ -34,7 +34,7 @@ const pesan = `I hope you have a lovely day and get to enjoy every little moment
 
 Things may be different now, but i’ll always wish the best for you. i genuinely hope you’re happy and doing well. enjoy your special day!
 
-Aku bangga sekali sama kamu. terimakasih ya, sudah bertahan, sudah mau terlahir ke bumi. 
+Aku bangga sekali sama kamu. terimakasih ya, sudah bertahan, sudah mau terlahir ke bumi.
 Aku merayakanmu -love you, always.🤍.`
 
 nama.innerHTML = pengirim
@@ -67,27 +67,16 @@ hilang1.addEventListener('click', () => {
   hilang1.style.display = "none"
   hilang2.style.display = "none"
 
+  // Pakai Array.from supaya emoji (🤍) tidak terpotong
+  const chars = Array.from(pesan)
   let i = 0
   const speed = 50
   messege2P.innerHTML = ""
 
-  const paragraf = pesan.split('\n\n')
-  
   const typeWriter = () => {
-  if (i < pesan.length) {
-    const char = pesan.charAt(i)
-    messege2P.innerHTML += char === '\n' ? '<br>' : char
-    i++
-
-    messege2.classList.remove('kelip')
-    setTimeout(typeWriter, speed)
-  } else {
-    // ...sama seperti sebelumnya
-  }
-}
-  const typeWriter = () => {
-    if (i < pesan.length) {
-      messege2P.innerHTML += pesan.charAt(i)
+    if (i < chars.length) {
+      const char = chars[i]
+      messege2P.innerHTML += char === '\n' ? '<br>' : char
       i++
 
       messege2.classList.remove('kelip')
@@ -103,6 +92,4 @@ hilang1.addEventListener('click', () => {
   }
 
   typeWriter()
-
-  
 })
