@@ -76,7 +76,7 @@ hilang1.addEventListener('click', () => {
   const typeWriter = () => {
     if (i < chars.length) {
       const char = chars[i]
-      messege2P.innerHTML += char === '\n' ? '<br>' : char
+      messege2P.innerHTML += char
       i++
 
       messege2.classList.remove('kelip')
