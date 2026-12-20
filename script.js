@@ -28,7 +28,7 @@ jam.innerHTML = `${hour}:${minutes}`
 // ISI PESAN
 // ================================
 
-const pengirim = "Gesihara"
+const pengirim = "Gishara"
 
 const pesan = `I hope you have a lovely day and get to enjoy every little moment of it. i hope this new age brings you more happiness, good health, and lots of beautiful things. and may life always be kind to you.
 
