@@ -72,6 +72,18 @@ hilang1.addEventListener('click', () => {
   messege2P.innerHTML = ""
 
   const typeWriter = () => {
+  if (i < pesan.length) {
+    const char = pesan.charAt(i)
+    messege2P.innerHTML += char === '\n' ? '<br>' : char
+    i++
+
+    messege2.classList.remove('kelip')
+    setTimeout(typeWriter, speed)
+  } else {
+    // ...sama seperti sebelumnya
+  }
+}
+  const typeWriter = () => {
     if (i < pesan.length) {
       messege2P.innerHTML += pesan.charAt(i)
       i++
